@@ -18,6 +18,7 @@ print("First 5 rows:\n", df.head())
 print("\nShape:", df.shape)
 print("\nMissing values:\n", df.isnull().sum())
 print("\nData types:\n", df.dtypes)
+print("\nColumns:\n",df.columns)
 
 current_year = 2026
 df["Car_Age"] = current_year - df["Year"]
@@ -112,7 +113,7 @@ sample_car = pd.DataFrame({
     "Present_Price": [9.5],
     "Driven_kms": [30000],
     "Fuel_Type": [le_dict["Fuel_Type"].transform(["Petrol"])[0]],
-    "Selling_type": [le_dict["Seller_Type"].transform(["Dealer"])[0]],
+    "Selling_type": [le_dict["Selling_type"].transform(["Dealer"])[0]],
     "Transmission": [le_dict["Transmission"].transform(["Manual"])[0]],
     "Owner": [0],
     "Car_Age": [5],
